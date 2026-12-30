@@ -18,7 +18,7 @@ To look right away, choose **Norn › Check for Updates…**
 
 ## Your notes
 
-They stay as files in your own folder. Looking for an update sends nothing about you or your notes.
+They stay as files in your own folder. Norn also keeps a copy of their text on your Mac, next to its settings, so it can open quickly. Looking for an update sends nothing about you or your notes.
 
 ## About this page
 
